@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفصل الأول - مجال البحث والمشروع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'arabic': ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1e3a8a',
+                        'secondary': '#3b82f6',
+                        'accent': '#60a5fa',
+                        'dark': '#1e293b',
+                        'light': '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .chapter-header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .section-card {
+            transition: all 0.3s ease;
+            border-right: 4px solid #3b82f6;
+        }
+        .section-card:hover {
+            transform: translateX(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(96, 165, 250, 0.1));
+            border-left: 4px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="font-arabic bg-gradient-to-br from-slate-50 to-blue-50">
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-sm shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-2xl font-bold gradient-text">
+                        <i class="fas fa-university mr-2"></i>
+                        SUMS
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الرئيسية</a>
+                    <a href="chapter1.html" class="text-primary font-semibold">الفصل الأول</a>
+                    <a href="chapter2.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الثاني</a>
+                    <a href="chapter3.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الثالث</a>
+                    <a href="chapter4.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الرابع</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chapter Header -->
+    <div class="chapter-header text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <div class="w-24 h-24 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-search text-4xl text-white"></i>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">الفصل الأول</h1>
+                <h2 class="text-2xl md:text-3xl font-semibold opacity-90">مجال البحث وموضوعه</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Research Field -->
+        <div class="section-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-microscope text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">مجال البحث وموضوعه</h3>
+            </div>
+            
+            <div class="highlight-box p-6 rounded-xl mb-6">
+                <h4 class="text-xl font-semibold text-primary mb-4">مجال البحث: تكنولوجيا التعليم وإدارة الجامعات</h4>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    يقع هذا المشروع في مجال <strong>تكنولوجيا التعليم الحديث وإدارة الجامعات</strong>، حيث يهدف إلى تطوير 
+                    نظام متكامل لإدارة العمليات الجامعية باستخدام أحدث تقنيات هندسة البرمجيات. 
+                    الموضوع الرئيسي هو تحليل وتصميم <strong>نظام إدارة الجامعة الذكية (Smart University Management System - SUMS)</strong> 
+                    الذي ي addresses التحديات الحالية في الأنظمة الجامعية التقليدية.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-blue-50 p-6 rounded-xl">
+                    <h5 class="text-lg font-semibold text-primary mb-3">
+                        <i class="fas fa-lightbulb mr-2"></i>
+                        المجالات الفرعية
+                    </h5>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-2"></i>
+                            إدارة العمليات الأكاديمية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-2"></i>
+                            قواعد البيانات الجامعية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-2"></i>
+                            التواصل الرقمي
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-2"></i>
+                            تحليل البيانات الأكاديمية
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-green-50 p-6 rounded-xl">
+                    <h5 class="text-lg font-semibold text-green-600 mb-3">
+                        <i class="fas fa-target mr-2"></i>
+                        الفئة المستهدفة
+                    </h5>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center">
+                            <i class="fas fa-users text-blue-500 ml-2"></i>
+                            الطلاب والطالبات
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-chalkboard-teacher text-purple-500 ml-2"></i>
+                            أعضاء هيئة التدريس
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-user-tie text-orange-500 ml-2"></i>
+                            الإداريين
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-cogs text-red-500 ml-2"></i>
+                            فريق التقنية
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Objectives -->
+        <div class="section-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-bullseye text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">أهداف المشروع</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                    <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="text-lg font-semibold text-primary mb-3">
+                            <i class="fas fa-robot mr-2"></i>
+                            الأهداف الرئيسية
+                        </h4>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-left text-blue-500 ml-3 mt-1"></i>
+                                <span><strong>أتمتة العمليات الأكاديمية:</strong> تحويل العمليات اليدوية إلى عمليات رقمية آلية</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-left text-blue-500 ml-3 mt-1"></i>
+                                <span><strong>تحسين التواصل:</strong> تمكين التواصل الفعال بين جميع أطراف العملية التعليمية</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-left text-blue-500 ml-3 mt-1"></i>
+                                <span><strong>تعزيز الكفاءة:</strong> تقليل الوقت والجهد المستغرق في العمليات الإدارية</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-left text-blue-500 ml-3 mt-1"></i>
+                                <span><strong>تتبع فوري:</strong> توفير معلومات محدثة لحظياً عن الأداء الأكاديمي</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-gradient-to-r from-green-50 to-emerald-50 p-6 rounded-xl border border-green-100">
+                        <h4 class="text-lg font-semibold text-green-600 mb-3">
+                            <i class="fas fa-chart-line mr-2"></i>
+                            الأهداف القابلة للقياس
+                        </h4>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold text-sm ml-3">50%</div>
+                                <span>تقليل الوقت المستغرق في العمليات الإدارية</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold text-sm ml-3">80%</div>
+                                <span>تحسين دقة البيانات الأكاديمية</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold text-sm ml-3">90%</div>
+                                <span>زيادة رضا المستخدمين عن الخدمات</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold text-sm ml-3">24/7</div>
+                                <span>توافر الخدمات على مدار الساعة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Importance -->
+        <div class="section-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-star text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">أهمية المشروع</h3>
+            </div>
+
+            <div class="highlight-box p-6 rounded-xl mb-6">
+                <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                    يكتسب هذا المشروع أهمية كبيرة في ظل التحول الرقمي الذي تشهده المؤسسات التعليمية، 
+                    حيث يساهم في تحقيق رؤية المملكة 2030 في مجال التحول الرقمي في التعليم.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="text-center p-6 bg-red-50 rounded-xl border border-red-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-red-600 mb-3">المشكلات الحالية</h4>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>الاعتماد على الورق</li>
+                        <li>تأخر في المعالجة</li>
+                        <li>أخطاء بشرية</li>
+                        <li>صعوبة في التتبع</li>
+                    </ul>
+                </div>
+
+                <div class="text-center p-6 bg-blue-50 rounded-xl border border-blue-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-lightbulb text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-blue-600 mb-3">الحلول المقترحة</h4>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>أتمتة العمليات</li>
+                        <li>معالجة فورية</li>
+                        <li>دقة عالية</li>
+                        <li>تتبع لحظي</li>
+                    </ul>
+                </div>
+
+                <div class="text-center p-6 bg-green-50 rounded-xl border border-green-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-trophy text-green-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-green-600 mb-3">الفوائد المتوقعة</h4>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>كفاءة عالية</li>
+                        <li>توفير في الوقت</li>
+                        <li>رضا المستخدمين</li>
+                        <li>دعم اتخاذ القرار</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Overview -->
+        <div class="section-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-eye text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">نبذة عن المشروع</h3>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gradient-to-r from-purple-50 to-violet-50 p-6 rounded-xl border border-purple-100">
+                    <h4 class="text-xl font-semibold text-purple-600 mb-4">
+                        <i class="fas fa-cogs mr-2"></i>
+                        الإجراءات المقترحة لعمل النظام
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h5 class="font-semibold text-gray-800 mb-2">الإجراءات الأساسية:</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    تسجيل الطلاب والموظفين
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    إدارة المقررات الدراسية
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    متابعة الحضور والغياب
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    إدارة الدرجات والنتائج
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-gray-800 mb-2">العمليات المتقدمة:</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    التقارير والإحصائيات
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    نظام التنبيهات
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    إدارة المستخدمين
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-arrow-left text-purple-500 ml-2"></i>
+                                    النسخ الاحتياطي
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-orange-50 to-amber-50 p-6 rounded-xl border border-orange-100">
+                    <h4 class="text-xl font-semibold text-orange-600 mb-4">
+                        <i class="fas fa-users mr-2"></i>
+                        الأطراف المشاركة في النظام
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-user-graduate text-blue-600 text-2xl"></i>
+                            </div>
+                            <h5 class="font-semibold text-gray-800 mb-2">الطلاب</h5>
+                            <p class="text-sm text-gray-600">تسجيل المقررات، متابعة الدرجات، التواصل مع الأساتذة</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-chalkboard-teacher text-purple-600 text-2xl"></i>
+                            </div>
+                            <h5 class="font-semibold text-gray-800 mb-2">أعضاء هيئة التدريس</h5>
+                            <p class="text-sm text-gray-600">إدارة المقررات، تسجيل الدرجات، متابعة الطلاب</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-user-tie text-green-600 text-2xl"></i>
+                            </div>
+                            <h5 class="font-semibold text-gray-800 mb-2">الإداريين</h5>
+                            <p class="text-sm text-gray-600">إدارة النظام، التقارير، اتخاذ القرار</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-teal-50 to-cyan-50 p-6 rounded-xl border border-teal-100">
+                    <h4 class="text-xl font-semibold text-teal-600 mb-4">
+                        <i class="fas fa-database mr-2"></i>
+                        أساليب جمع البيانات
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-semibold text-gray-800 mb-3">الطرق النوعية:</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center">
+                                    <i class="fas fa-comments text-teal-500 ml-2"></i>
+                                    مقابلات مع المستخدمين
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-users text-teal-500 ml-2"></i>
+                                    جلسات العصف الذهني
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-clipboard text-teal-500 ml-2"></i>
+                                    استبيانات مفتوحة
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-gray-800 mb-3">الطرق الكمية:</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-center">
+                                    <i class="fas fa-chart-bar text-teal-500 ml-2"></i>
+                                    تحليل البيانات الحالية
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-poll text-teal-500 ml-2"></i>
+                                    استبيانات مغلقة
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-search text-teal-500 ml-2"></i>
+                                    دراسة الحالات المشابهة
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation to Next Chapter -->
+        <div class="flex justify-between items-center mt-12">
+            <a href="index.html" class="flex items-center text-gray-600 hover:text-primary transition-colors">
+                <i class="fas fa-arrow-right ml-2"></i>
+                العودة إلى الرئيسية
+            </a>
+            <a href="chapter2.html" class="flex items-center bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full hover:shadow-lg transition-all">
+                الفصل التالي: البيانات والمتطلبات
+                <i class="fas fa-arrow-left mr-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">© 2024 مشروع هندسة البرمجيات - الفصل الأول: مجال البحث والمشروع</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.section-card');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+<script>
+    document.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === ' ') {
+            e.preventDefault();
+            window.parent.postMessage('go-next', '*');
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            window.parent.postMessage('go-prev', '*');
+        }
+    });
+</script>
+</body>
+</html>

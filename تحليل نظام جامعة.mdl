@@ -1,0 +1,2921 @@
+
+(object Petal
+    version    	42
+    _written   	"Rose 4.5.8054a"
+    charSet    	178)
+
+(object Design "Logical View"
+    is_unit    	TRUE
+    is_loaded  	TRUE
+    quid       	"5F00802801F2"
+    defaults   	(object defaults
+	rightMargin 	0.250000
+	leftMargin 	0.250000
+	topMargin  	0.250000
+	bottomMargin 	0.500000
+	pageOverlap 	0.250000
+	clipIconLabels 	TRUE
+	autoResize 	TRUE
+	snapToGrid 	TRUE
+	gridX      	16
+	gridY      	16
+	defaultFont 	(object Font
+	    size       	10
+	    face       	"Arial"
+	    charSet    	178
+	    bold       	FALSE
+	    italics    	FALSE
+	    underline  	FALSE
+	    strike     	FALSE
+	    color      	0
+	    default_color 	TRUE)
+	showMessageNum 	1
+	showClassOfObject 	TRUE
+	notation   	"Unified")
+    root_usecase_package 	(object Class_Category "Use Case View"
+	quid       	"5F00802801F4"
+	exportControl 	"Public"
+	global     	TRUE
+	logical_models 	(list unit_reference_list
+	    (object Class "NewClass"
+		quid       	"5F00A35100B7"
+		stereotype 	"Actor")
+	    (object Class "«·ﬁ—«¡"
+		quid       	"5F01AF460337"
+		stereotype 	"Actor")
+	    (object Class "«·„Õ——"
+		quid       	"5F01AF56008C"
+		stereotype 	"Actor")
+	    (object Class "«·ÿ«·»"
+		quid       	"5F01B1140202"
+		stereotype 	"Actor")
+	    (object Class "ﬁ”„ «· ”ÃÌ·"
+		quid       	"5F01B12700FA"
+		stereotype 	"Actor")
+	    (object Class "«·„œÌ—"
+		quid       	"5F01B1340161"
+		stereotype 	"Actor"
+		used_nodes 	(list uses_relationship_list
+		    (object Uses_Relationship
+			quid       	"5F01B9970198"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Class "«·«” «– «Ê «·„Õ«÷—"
+		quid       	"5F01B3DB02C5"
+		stereotype 	"Actor")
+	    (object Class "ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+		quid       	"5F01B6B70152"
+		stereotype 	"Actor")
+	    (object Class "ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+		quid       	"5F01B6D60052"
+		stereotype 	"Actor")
+	    (object Class "ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+		quid       	"5F01B6E9005A"
+		stereotype 	"Actor")
+	    (object Class "ﬁ”„ «·„«·Ì…"
+		quid       	"5F01B8AA030D"
+		stereotype 	"Actor")
+	    (object UseCase "«·«ÿ·«⁄"
+		quid       	"5F01AF78026B")
+	    (object UseCase "«· ⁄·Ìﬁ"
+		quid       	"5F01AF800124")
+	    (object UseCase "«·»ÕÀ"
+		quid       	"5F01AF820304")
+	    (object UseCase "«·«÷«›…"
+		quid       	"5F01AF8500DD")
+	    (object UseCase "«·œŒÊ·"
+		quid       	"5F01AF8F038C")
+	    (object UseCase "«· ⁄œÌ·"
+		quid       	"5F01AF940044")
+	    (object UseCase "«·»Ê«»…"
+		quid       	"5F01B38800D6")
+	    (object UseCase " ⁄œÌ· «·⁄·«„« "
+		quid       	"5F01B38903BE")
+	    (object UseCase "«÷«›… „ﬁ——"
+		quid       	"5F01B38B0356")
+	    (object UseCase "ﬁ—«∆… «·«⁄·«‰« "
+		quid       	"5F01B38E0146")
+	    (object UseCase "«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« "
+		quid       	"5F01B44003BE")
+	    (object UseCase "„—«”… «·›—Ê⁄ «·«Œ—Ï"
+		quid       	"5F01B44C0306")
+	    (object UseCase "«÷«›… «⁄·«‰« "
+		quid       	"5F01B7ED03D1")
+	    (object UseCase "«·„”«⁄œ«  Ê«·„‰Õ"
+		quid       	"5F01B85F02B1")
+	    (object UseCase "«· Õﬂ„ » «·„‰Õ Ê«·„”«⁄œ«  «·„«·Ì…"
+		quid       	"5F01B87F02D9")
+	    (object UseCase "«·»‰ﬂ Ê«·„’—Ê›« "
+		quid       	"5F01B9150376")
+	    (object Association "$UNNAMED$0"
+		quid       	"5F01AFFD0063"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$1"
+			quid       	"5F01AFFE0245"
+			supplier   	"Use Case View::«·«ÿ·«⁄"
+			quidu      	"5F01AF78026B"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$2"
+			quid       	"5F01AFFE0246"
+			supplier   	"Use Case View::«·ﬁ—«¡"
+			quidu      	"5F01AF460337")))
+	    (object Association "$UNNAMED$3"
+		quid       	"5F01B0160183"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$4"
+			quid       	"5F01B01603CC"
+			supplier   	"Use Case View::«· ⁄·Ìﬁ"
+			quidu      	"5F01AF800124"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$5"
+			quid       	"5F01B01603CD"
+			supplier   	"Use Case View::«·ﬁ—«¡"
+			quidu      	"5F01AF460337")))
+	    (object Association "$UNNAMED$6"
+		quid       	"5F01B02103E3"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$7"
+			quid       	"5F01B0220383"
+			supplier   	"Use Case View::«·»ÕÀ"
+			quidu      	"5F01AF820304"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$8"
+			quid       	"5F01B0220384"
+			supplier   	"Use Case View::«·ﬁ—«¡"
+			quidu      	"5F01AF460337")))
+	    (object Association "$UNNAMED$9"
+		quid       	"5F01B029038B"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$10"
+			quid       	"5F01B02A033D"
+			supplier   	"Use Case View::«· ⁄·Ìﬁ"
+			quidu      	"5F01AF800124"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$11"
+			quid       	"5F01B02A033E"
+			supplier   	"Use Case View::«·„Õ——"
+			quidu      	"5F01AF56008C")))
+	    (object Association "$UNNAMED$12"
+		quid       	"5F01B02D01AE"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$13"
+			quid       	"5F01B02E018B"
+			supplier   	"Use Case View::«·«÷«›…"
+			quidu      	"5F01AF8500DD"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$14"
+			quid       	"5F01B02E018C"
+			supplier   	"Use Case View::«·„Õ——"
+			quidu      	"5F01AF56008C")))
+	    (object Association "$UNNAMED$15"
+		quid       	"5F01B03301AF"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$16"
+			quid       	"5F01B0340283"
+			supplier   	"Use Case View::«·œŒÊ·"
+			quidu      	"5F01AF8F038C"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$17"
+			quid       	"5F01B0340284"
+			supplier   	"Use Case View::«·„Õ——"
+			quidu      	"5F01AF56008C")))
+	    (object Association "$UNNAMED$18"
+		quid       	"5F01B04A02A3"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$19"
+			quid       	"5F01B04B02DE"
+			supplier   	"Use Case View::«· ⁄œÌ·"
+			quidu      	"5F01AF940044"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$20"
+			quid       	"5F01B04B02DF"
+			supplier   	"Use Case View::«·„Õ——"
+			quidu      	"5F01AF56008C")))
+	    (object Association "$UNNAMED$21"
+		quid       	"5F01B4890307"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$22"
+			quid       	"5F01B48A030D"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$23"
+			quid       	"5F01B48A030E"
+			supplier   	"Use Case View::«·ÿ«·»"
+			quidu      	"5F01B1140202")))
+	    (object Association "$UNNAMED$24"
+		quid       	"5F01B48F0358"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$25"
+			quid       	"5F01B491020E"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$26"
+			quid       	"5F01B491020F"
+			supplier   	"Use Case View::«·ÿ«·»"
+			quidu      	"5F01B1140202")))
+	    (object Association "$UNNAMED$27"
+		quid       	"5F01B49601F1"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$28"
+			quid       	"5F01B4990066"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$29"
+			quid       	"5F01B4990067"
+			supplier   	"Use Case View::ﬁ”„ «· ”ÃÌ·"
+			quidu      	"5F01B12700FA")))
+	    (object Association "$UNNAMED$30"
+		quid       	"5F01B49F0339"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$31"
+			quid       	"5F01B4A1026E"
+			supplier   	"Use Case View::«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« "
+			quidu      	"5F01B44003BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$32"
+			quid       	"5F01B4A1026F"
+			supplier   	"Use Case View::ﬁ”„ «· ”ÃÌ·"
+			quidu      	"5F01B12700FA")))
+	    (object Association "$UNNAMED$33"
+		quid       	"5F01B4B702BD"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$34"
+			quid       	"5F01B4B80316"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$35"
+			quid       	"5F01B4B80317"
+			supplier   	"Use Case View::«·«” «– «Ê «·„Õ«÷—"
+			quidu      	"5F01B3DB02C5")))
+	    (object Association "$UNNAMED$36"
+		quid       	"5F01B4BA0378"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$37"
+			quid       	"5F01B4BB02CF"
+			supplier   	"Use Case View:: ⁄œÌ· «·⁄·«„« "
+			quidu      	"5F01B38903BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$38"
+			quid       	"5F01B4BB02D0"
+			supplier   	"Use Case View::«·«” «– «Ê «·„Õ«÷—"
+			quidu      	"5F01B3DB02C5")))
+	    (object Association "$UNNAMED$39"
+		quid       	"5F01B4BD02A8"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$40"
+			quid       	"5F01B4C001FF"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$41"
+			quid       	"5F01B4C00200"
+			supplier   	"Use Case View::«·«” «– «Ê «·„Õ«÷—"
+			quidu      	"5F01B3DB02C5")))
+	    (object Association "$UNNAMED$42"
+		quid       	"5F01B4D002BC"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$43"
+			quid       	"5F01B4D20116"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$44"
+			quid       	"5F01B4D20117"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$45"
+		quid       	"5F01B4D402A9"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$46"
+			quid       	"5F01B4D6016E"
+			supplier   	"Use Case View:: ⁄œÌ· «·⁄·«„« "
+			quidu      	"5F01B38903BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$47"
+			quid       	"5F01B4D6016F"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$48"
+		quid       	"5F01B4D802C2"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$49"
+			quid       	"5F01B4D9033E"
+			supplier   	"Use Case View::«÷«›… „ﬁ——"
+			quidu      	"5F01B38B0356"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$50"
+			quid       	"5F01B4D9033F"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$51"
+		quid       	"5F01B4DB0289"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$52"
+			quid       	"5F01B4DC0244"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$53"
+			quid       	"5F01B4DC0245"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$54"
+		quid       	"5F01B4DE01D9"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$55"
+			quid       	"5F01B4DF0185"
+			supplier   	"Use Case View::«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« "
+			quidu      	"5F01B44003BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$56"
+			quid       	"5F01B4DF0186"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$57"
+		quid       	"5F01B4E10368"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$58"
+			quid       	"5F01B4E30017"
+			supplier   	"Use Case View::„—«”… «·›—Ê⁄ «·«Œ—Ï"
+			quidu      	"5F01B44C0306"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$59"
+			quid       	"5F01B4E30018"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$60"
+		quid       	"5F01B7D60271"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$61"
+			quid       	"5F01B7D802AA"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$62"
+			quid       	"5F01B7D802AB"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$63"
+		quid       	"5F01B7DB00B2"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$64"
+			quid       	"5F01B7DE02CB"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$65"
+			quid       	"5F01B7DE02CC"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$66"
+		quid       	"5F01B7E10061"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$67"
+			quid       	"5F01B7E30299"
+			supplier   	"Use Case View::«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« "
+			quidu      	"5F01B44003BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$68"
+			quid       	"5F01B7E3029A"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$69"
+		quid       	"5F01B7E6027C"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$70"
+			quid       	"5F01B7EA01B2"
+			supplier   	"Use Case View::„—«”… «·›—Ê⁄ «·«Œ—Ï"
+			quidu      	"5F01B44C0306"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$71"
+			quid       	"5F01B7EA01B3"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$72"
+		quid       	"5F01B7F80291"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$73"
+			quid       	"5F01B7F90269"
+			supplier   	"Use Case View::«÷«›… «⁄·«‰« "
+			quidu      	"5F01B7ED03D1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$74"
+			quid       	"5F01B7F9026A"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A")))
+	    (object Association "$UNNAMED$75"
+		quid       	"5F01B7FB029B"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$76"
+			quid       	"5F01B7FC0341"
+			supplier   	"Use Case View::«÷«›… «⁄·«‰« "
+			quidu      	"5F01B7ED03D1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$77"
+			quid       	"5F01B7FC0342"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161")))
+	    (object Association "$UNNAMED$78"
+		quid       	"5F01B7FF01A0"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$79"
+			quid       	"5F01B800029A"
+			supplier   	"Use Case View::«÷«›… «⁄·«‰« "
+			quidu      	"5F01B7ED03D1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$80"
+			quid       	"5F01B800029B"
+			supplier   	"Use Case View::ﬁ”„ «· ”ÃÌ·"
+			quidu      	"5F01B12700FA")))
+	    (object Association "$UNNAMED$81"
+		quid       	"5F01B837009A"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$82"
+			quid       	"5F01B8380159"
+			supplier   	"Use Case View::„—«”… «·›—Ê⁄ «·«Œ—Ï"
+			quidu      	"5F01B44C0306"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$83"
+			quid       	"5F01B838015A"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A")))
+	    (object Association "$UNNAMED$84"
+		quid       	"5F01B83C00CD"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$85"
+			quid       	"5F01B83D02D2"
+			supplier   	"Use Case View::«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« "
+			quidu      	"5F01B44003BE"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$86"
+			quid       	"5F01B83D02D3"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A")))
+	    (object Association "$UNNAMED$87"
+		quid       	"5F01B8400044"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$88"
+			quid       	"5F01B841016C"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$89"
+			quid       	"5F01B841016D"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A")))
+	    (object Association "$UNNAMED$90"
+		quid       	"5F01B86C0304"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$91"
+			quid       	"5F01B86E0109"
+			supplier   	"Use Case View::«·„”«⁄œ«  Ê«·„‰Õ"
+			quidu      	"5F01B85F02B1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$92"
+			quid       	"5F01B86E010A"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$93"
+		quid       	"5F01B873002F"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$94"
+			quid       	"5F01B8750131"
+			supplier   	"Use Case View::«·„”«⁄œ«  Ê«·„‰Õ"
+			quidu      	"5F01B85F02B1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$95"
+			quid       	"5F01B8750132"
+			supplier   	"Use Case View::«·ÿ«·»"
+			quidu      	"5F01B1140202")))
+	    (object Association "$UNNAMED$96"
+		quid       	"5F01B89A01D6"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$97"
+			quid       	"5F01B89C036A"
+			supplier   	"Use Case View::«· Õﬂ„ » «·„‰Õ Ê«·„”«⁄œ«  «·„«·Ì…"
+			quidu      	"5F01B87F02D9"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$98"
+			quid       	"5F01B89C036B"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152")))
+	    (object Association "$UNNAMED$99"
+		quid       	"5F01B8B501E3"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$100"
+			quid       	"5F01B8B900D2"
+			supplier   	"Use Case View::ﬁ—«∆… «·«⁄·«‰« "
+			quidu      	"5F01B38E0146"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$101"
+			quid       	"5F01B8B900D3"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D")))
+	    (object Association "$UNNAMED$102"
+		quid       	"5F01B8BB032C"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$103"
+			quid       	"5F01B8BD0274"
+			supplier   	"Use Case View::«÷«›… «⁄·«‰« "
+			quidu      	"5F01B7ED03D1"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$104"
+			quid       	"5F01B8BD0275"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D")))
+	    (object Association "$UNNAMED$105"
+		quid       	"5F01B8C20060"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$106"
+			quid       	"5F01B8C30305"
+			supplier   	"Use Case View::«·»Ê«»…"
+			quidu      	"5F01B38800D6"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$107"
+			quid       	"5F01B8C30306"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D")))
+	    (object Association "$UNNAMED$108"
+		quid       	"5F01B49B0298"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$109"
+			quid       	"5F01B49C038D"
+			supplier   	"Use Case View::«÷«›… „ﬁ——"
+			quidu      	"5F01B38B0356"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$110"
+			quid       	"5F01B49C038E"
+			supplier   	"Use Case View::ﬁ”„ «· ”ÃÌ·"
+			quidu      	"5F01B12700FA")))
+	    (object Association "$UNNAMED$111"
+		quid       	"5F01B93203A2"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$112"
+			quid       	"5F01B9330259"
+			supplier   	"Use Case View::«·»‰ﬂ Ê«·„’—Ê›« "
+			quidu      	"5F01B9150376"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$113"
+			quid       	"5F01B933025B"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D")))
+	    (object Association "$UNNAMED$114"
+		quid       	"5F01B93E03CE"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$115"
+			quid       	"5F01B94102CE"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$116"
+			quid       	"5F01B9410313"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A")))
+	    (object Association "$UNNAMED$117"
+		quid       	"5F01B94501DB"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$118"
+			quid       	"5F01B9470151"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$119"
+			quid       	"5F01B9470182"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D")))
+	    (object Association "$UNNAMED$120"
+		quid       	"5F01B983038B"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$121"
+			quid       	"5F01B98B038E"
+			supplier   	"Use Case View::«·„œÌ—"
+			quidu      	"5F01B1340161"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$122"
+			quid       	"5F01B98B03C7"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Association "$UNNAMED$123"
+		quid       	"5F01B9910370"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$124"
+			quid       	"5F01B9920383"
+			supplier   	"Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »"
+			quidu      	"5F01B6E9005A"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$125"
+			quid       	"5F01B99203BD"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Association "$UNNAMED$126"
+		quid       	"5F01B99B028B"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$127"
+			quid       	"5F01B99C0339"
+			supplier   	"Use Case View::«·«” «– «Ê «·„Õ«÷—"
+			quidu      	"5F01B3DB02C5"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$128"
+			quid       	"5F01B99C0373"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Association "$UNNAMED$129"
+		quid       	"5F01B9A901BE"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$130"
+			quid       	"5F01B9B50381"
+			supplier   	"Use Case View::ﬁ”„ «·„«·Ì…"
+			quidu      	"5F01B8AA030D"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$131"
+			quid       	"5F01B9B503C3"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Association "$UNNAMED$132"
+		quid       	"5F01B9BA0067"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$133"
+			quid       	"5F01B9BB00AD"
+			supplier   	"Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…"
+			quidu      	"5F01B6B70152"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$134"
+			quid       	"5F01B9BB00DC"
+			supplier   	"Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰"
+			quidu      	"5F01B6D60052")))
+	    (object Association "$UNNAMED$135"
+		quid       	"5F01BA7900FD"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$136"
+			quid       	"5F01BA7B00CE"
+			supplier   	"Use Case View::«÷«›… „ﬁ——"
+			quidu      	"5F01B38B0356"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$137"
+			quid       	"5F01BA7B00CF"
+			supplier   	"Use Case View::«·ÿ«·»"
+			quidu      	"5F01B1140202"))))
+	logical_presentations 	(list unit_reference_list
+	    (object UseCaseDiagram "Main"
+		quid       	"5F008028037A"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object ClassView "Class" "Use Case View::NewClass" @1
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(832, 288)
+			label      	(object ItemLabel
+			    Parent_View 	@1
+			    location   	(832, 448)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"NewClass")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F00A35100B7"
+			annotation 	8
+			autoResize 	TRUE)))
+	    (object UseCaseDiagram "„Êﬁ⁄ «·ﬂ —Ê‰Ì"
+		quid       	"5F01AF330032"
+		title      	"„Êﬁ⁄ «·ﬂ —Ê‰Ì"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	1747
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object UseCaseView "Use Case View::«·«ÿ·«⁄" @2
+			location   	(2640, 176)
+			label      	(object ItemLabel
+			    Parent_View 	@2
+			    location   	(2640, 314)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·«ÿ·«⁄")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF78026B"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Use Case View::«·ﬁ—«¡" @3
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(2016, 720)
+			label      	(object ItemLabel
+			    Parent_View 	@3
+			    location   	(2016, 880)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"«·ﬁ—«¡")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF460337"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$0" @4
+			location   	(2321, 448)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01AFFD0063"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$1" @5
+				Parent_View 	@4
+				location   	(1905, -544)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01AFFE0245"
+				client     	@4
+				supplier   	@2
+				line_style 	0)
+			    (object RoleView "$UNNAMED$2" @6
+				Parent_View 	@4
+				location   	(1905, -544)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01AFFE0246"
+				client     	@4
+				supplier   	@3
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«·»ÕÀ" @7
+			location   	(2640, 688)
+			label      	(object ItemLabel
+			    Parent_View 	@7
+			    location   	(2640, 826)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·»ÕÀ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF820304"
+			height     	118
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$6" @8
+			location   	(2301, 702)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B02103E3"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$7" @9
+				Parent_View 	@8
+				location   	(1981, -162)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B0220383"
+				client     	@8
+				supplier   	@7
+				line_style 	0)
+			    (object RoleView "$UNNAMED$8" @10
+				Parent_View 	@8
+				location   	(1981, -162)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B0220384"
+				client     	@8
+				supplier   	@3
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«· ⁄·Ìﬁ" @11
+			location   	(2640, 416)
+			label      	(object ItemLabel
+			    Parent_View 	@11
+			    location   	(2640, 554)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«· ⁄·Ìﬁ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF800124"
+			height     	118
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$3" @12
+			location   	(2301, 578)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B0160183"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$4" @13
+				Parent_View 	@12
+				location   	(1885, -414)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B01603CC"
+				client     	@12
+				supplier   	@11
+				line_style 	0)
+			    (object RoleView "$UNNAMED$5" @14
+				Parent_View 	@12
+				location   	(1885, -414)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B01603CD"
+				client     	@12
+				supplier   	@3
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«·«÷«›…" @15
+			location   	(2640, 944)
+			label      	(object ItemLabel
+			    Parent_View 	@15
+			    location   	(2640, 1082)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·«÷«›…")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF8500DD"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«·œŒÊ·" @16
+			location   	(2640, 1216)
+			label      	(object ItemLabel
+			    Parent_View 	@16
+			    location   	(2640, 1354)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·œŒÊ·")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF8F038C"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Use Case View::«·„Õ——" @17
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(3248, 624)
+			label      	(object ItemLabel
+			    Parent_View 	@17
+			    location   	(3248, 784)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"«·„Õ——")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF56008C"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$9" @18
+			location   	(2967, 526)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B029038B"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$10" @19
+				Parent_View 	@18
+				location   	(1479, -466)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B02A033D"
+				client     	@18
+				supplier   	@11
+				line_style 	0)
+			    (object RoleView "$UNNAMED$11" @20
+				Parent_View 	@18
+				location   	(1479, -466)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B02A033E"
+				client     	@18
+				supplier   	@17
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$12" @21
+			location   	(2966, 768)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B02D01AE"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$13" @22
+				Parent_View 	@21
+				location   	(1478, -224)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B02E018B"
+				client     	@21
+				supplier   	@15
+				line_style 	0)
+			    (object RoleView "$UNNAMED$14" @23
+				Parent_View 	@21
+				location   	(1478, -224)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B02E018C"
+				client     	@21
+				supplier   	@17
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$15" @24
+			location   	(2940, 917)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B03301AF"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$16" @25
+				Parent_View 	@24
+				location   	(1452, -75)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B0340283"
+				client     	@24
+				supplier   	@16
+				line_style 	0)
+			    (object RoleView "$UNNAMED$17" @26
+				Parent_View 	@24
+				location   	(1452, -75)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B0340284"
+				client     	@24
+				supplier   	@17
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«· ⁄œÌ·" @27
+			location   	(2640, 1472)
+			label      	(object ItemLabel
+			    Parent_View 	@27
+			    location   	(2640, 1610)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«· ⁄œÌ·")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01AF940044"
+			height     	118
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$18" @28
+			location   	(2933, 1058)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B04A02A3"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$19" @29
+				Parent_View 	@28
+				location   	(1381, 290)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B04B02DE"
+				client     	@28
+				supplier   	@27
+				line_style 	0)
+			    (object RoleView "$UNNAMED$20" @30
+				Parent_View 	@28
+				location   	(1381, 290)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B04B02DF"
+				client     	@28
+				supplier   	@17
+				line_style 	0)))))
+	    (object UseCaseDiagram "‰Ÿ«„ Ã«„⁄… «·ﬁœ” «·„› ÊÕ…"
+		quid       	"5F01B102033E"
+		title      	"‰Ÿ«„ Ã«„⁄… «·ﬁœ” «·„› ÊÕ…"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	77
+		items      	(list diagram_item_list
+		    (object UseCaseView "Use Case View:: ⁄œÌ· «·⁄·«„« " @31
+			location   	(1280, 352)
+			label      	(object ItemLabel
+			    Parent_View 	@31
+			    location   	(1280, 490)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	" ⁄œÌ· «·⁄·«„« ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B38903BE"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::„—«”… «·›—Ê⁄ «·«Œ—Ï" @32
+			location   	(1280, 1184)
+			label      	(object ItemLabel
+			    Parent_View 	@32
+			    location   	(1280, 1322)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"„—«”… «·›—Ê⁄ «·«Œ—Ï")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B44C0306"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« " @33
+			location   	(1280, 944)
+			label      	(object ItemLabel
+			    Parent_View 	@33
+			    location   	(1280, 1082)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«· ⁄œÌ· ⁄·Ï «·«⁄·«‰« ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B44003BE"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«·„”«⁄œ«  Ê«·„‰Õ" @34
+			location   	(1440, 1776)
+			label      	(object ItemLabel
+			    Parent_View 	@34
+			    location   	(1440, 1914)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·„”«⁄œ«  Ê«·„‰Õ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B85F02B1"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«· Õﬂ„ » «·„‰Õ Ê«·„”«⁄œ«  «·„«·Ì…" @35
+			location   	(992, 1776)
+			label      	(object ItemLabel
+			    Parent_View 	@35
+			    location   	(992, 1914)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«· Õﬂ„ » «·„‰Õ Ê«·„”«⁄œ«  «·„«·Ì…")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B87F02D9"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::ﬁ—«∆… «·«⁄·«‰« " @36
+			location   	(1280, 736)
+			label      	(object ItemLabel
+			    Parent_View 	@36
+			    location   	(1280, 874)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"ﬁ—«∆… «·«⁄·«‰« ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B38E0146"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«÷«›… «⁄·«‰« " @37
+			location   	(1296, 1440)
+			label      	(object ItemLabel
+			    Parent_View 	@37
+			    location   	(1296, 1578)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«÷«›… «⁄·«‰« ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B7ED03D1"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Use Case View::«·»Ê«»…" @38
+			location   	(1280, 144)
+			label      	(object ItemLabel
+			    Parent_View 	@38
+			    location   	(1280, 282)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·»Ê«»…")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B38800D6"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Use Case View::ﬁ”„ «· ”ÃÌ·" @39
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(2656, 768)
+			label      	(object ItemLabel
+			    Parent_View 	@39
+			    location   	(2656, 928)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"ﬁ”„ «· ”ÃÌ·")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B12700FA"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$27" @40
+			location   	(1991, 464)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B49601F1"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$28" @41
+				Parent_View 	@40
+				location   	(-9, -480)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4990066"
+				client     	@40
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$29" @42
+				Parent_View 	@40
+				location   	(-9, -480)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4990067"
+				client     	@40
+				supplier   	@39
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$30" @43
+			location   	(1991, 849)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B49F0339"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$31" @44
+				Parent_View 	@43
+				location   	(-9, -95)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4A1026E"
+				client     	@43
+				supplier   	@33
+				line_style 	0)
+			    (object RoleView "$UNNAMED$32" @45
+				Parent_View 	@43
+				location   	(-9, -95)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4A1026F"
+				client     	@43
+				supplier   	@39
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$78" @46
+			location   	(2000, 1089)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7FF01A0"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$79" @47
+				Parent_View 	@46
+				location   	(-128, 305)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B800029A"
+				client     	@46
+				supplier   	@37
+				line_style 	0)
+			    (object RoleView "$UNNAMED$80" @48
+				Parent_View 	@46
+				location   	(-128, 305)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B800029B"
+				client     	@46
+				supplier   	@39
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«·»‰ﬂ Ê«·„’—Ê›« " @49
+			location   	(1856, 1808)
+			label      	(object ItemLabel
+			    Parent_View 	@49
+			    location   	(1856, 1946)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«·»‰ﬂ Ê«·„’—Ê›« ")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B9150376"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Use Case View::«·„œÌ—" @50
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(448, 784)
+			label      	(object ItemLabel
+			    Parent_View 	@50
+			    location   	(448, 944)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"«·„œÌ—")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B1340161"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$42" @51
+			location   	(853, 467)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4D002BC"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$43" @52
+				Parent_View 	@51
+				location   	(613, -813)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D20116"
+				client     	@51
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$44" @53
+				Parent_View 	@51
+				location   	(613, -813)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D20117"
+				client     	@51
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$45" @54
+			location   	(837, 579)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4D402A9"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$46" @55
+				Parent_View 	@54
+				location   	(597, -701)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D6016E"
+				client     	@54
+				supplier   	@31
+				line_style 	0)
+			    (object RoleView "$UNNAMED$47" @56
+				Parent_View 	@54
+				location   	(597, -701)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D6016F"
+				client     	@54
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$51" @57
+			location   	(837, 758)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4DB0289"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$52" @58
+				Parent_View 	@57
+				location   	(597, -522)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4DC0244"
+				client     	@57
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$53" @59
+				Parent_View 	@57
+				location   	(597, -522)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4DC0245"
+				client     	@57
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$54" @60
+			location   	(837, 856)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4DE01D9"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$55" @61
+				Parent_View 	@60
+				location   	(597, -424)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4DF0185"
+				client     	@60
+				supplier   	@33
+				line_style 	0)
+			    (object RoleView "$UNNAMED$56" @62
+				Parent_View 	@60
+				location   	(597, -424)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4DF0186"
+				client     	@60
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$57" @63
+			location   	(837, 970)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4E10368"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$58" @64
+				Parent_View 	@63
+				location   	(597, -310)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4E30017"
+				client     	@63
+				supplier   	@32
+				line_style 	0)
+			    (object RoleView "$UNNAMED$59" @65
+				Parent_View 	@63
+				location   	(597, -310)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4E30018"
+				client     	@63
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$75" @66
+			location   	(862, 1104)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7FB029B"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$76" @67
+				Parent_View 	@66
+				location   	(478, 320)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7FC0341"
+				client     	@66
+				supplier   	@37
+				line_style 	0)
+			    (object RoleView "$UNNAMED$77" @68
+				Parent_View 	@66
+				location   	(478, 320)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7FC0342"
+				client     	@66
+				supplier   	@50
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::ﬁ”„ «·«Ê«“„ Ê«·ﬂ »" @69
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(384, 1584)
+			label      	(object ItemLabel
+			    Parent_View 	@69
+			    location   	(384, 1744)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"ﬁ”„ «·«Ê«“„ Ê«·ﬂ »")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B6E9005A"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$72" @70
+			location   	(812, 1512)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7F80291"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$73" @71
+				Parent_View 	@70
+				location   	(428, -72)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7F90269"
+				client     	@70
+				supplier   	@37
+				line_style 	0)
+			    (object RoleView "$UNNAMED$74" @72
+				Parent_View 	@70
+				location   	(428, -72)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7F9026A"
+				client     	@70
+				supplier   	@69
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$81" @73
+			location   	(788, 1399)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B837009A"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$82" @74
+				Parent_View 	@73
+				location   	(404, -185)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8380159"
+				client     	@73
+				supplier   	@32
+				line_style 	0)
+			    (object RoleView "$UNNAMED$83" @75
+				Parent_View 	@73
+				location   	(404, -185)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B838015A"
+				client     	@73
+				supplier   	@69
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$84" @76
+			location   	(786, 1293)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B83C00CD"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$85" @77
+				Parent_View 	@76
+				location   	(402, -291)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B83D02D2"
+				client     	@76
+				supplier   	@33
+				line_style 	0)
+			    (object RoleView "$UNNAMED$86" @78
+				Parent_View 	@76
+				location   	(402, -291)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B83D02D3"
+				client     	@76
+				supplier   	@69
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$87" @79
+			location   	(808, 1178)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B8400044"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$88" @80
+				Parent_View 	@79
+				location   	(424, -406)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B841016C"
+				client     	@79
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$89" @81
+				Parent_View 	@79
+				location   	(424, -406)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B841016D"
+				client     	@79
+				supplier   	@69
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::«·«” «– «Ê «·„Õ«÷—" @82
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(384, 224)
+			label      	(object ItemLabel
+			    Parent_View 	@82
+			    location   	(384, 384)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"«·«” «– «Ê «·„Õ«÷—")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B3DB02C5"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$33" @83
+			location   	(805, 183)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4B702BD"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$34" @84
+				Parent_View 	@83
+				location   	(533, -553)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4B80316"
+				client     	@83
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$35" @85
+				Parent_View 	@83
+				location   	(533, -553)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4B80317"
+				client     	@83
+				supplier   	@82
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$36" @86
+			location   	(805, 282)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4BA0378"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$37" @87
+				Parent_View 	@86
+				location   	(533, -454)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4BB02CF"
+				client     	@86
+				supplier   	@31
+				line_style 	0)
+			    (object RoleView "$UNNAMED$38" @88
+				Parent_View 	@86
+				location   	(533, -454)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4BB02D0"
+				client     	@86
+				supplier   	@82
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$39" @89
+			location   	(811, 466)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4BD02A8"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$40" @90
+				Parent_View 	@89
+				location   	(539, -270)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4C001FF"
+				client     	@89
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$41" @91
+				Parent_View 	@89
+				location   	(539, -270)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4C00200"
+				client     	@89
+				supplier   	@82
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::ﬁ”„ «·„«·Ì…" @92
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(2272, 1600)
+			label      	(object ItemLabel
+			    Parent_View 	@92
+			    location   	(2272, 1760)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"ﬁ”„ «·„«·Ì…")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B8AA030D"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$99" @93
+			location   	(1797, 1186)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B8B501E3"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$100" @94
+				Parent_View 	@93
+				location   	(-475, -414)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8B900D2"
+				client     	@93
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$101" @95
+				Parent_View 	@93
+				location   	(-475, -414)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8B900D3"
+				client     	@93
+				supplier   	@92
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$102" @96
+			location   	(1808, 1520)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B8BB032C"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$103" @97
+				Parent_View 	@96
+				location   	(-464, -80)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8BD0274"
+				client     	@96
+				supplier   	@37
+				line_style 	0)
+			    (object RoleView "$UNNAMED$104" @98
+				Parent_View 	@96
+				location   	(-464, -80)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8BD0275"
+				client     	@96
+				supplier   	@92
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$105" @99
+			location   	(1770, 865)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B8C20060"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$106" @100
+				Parent_View 	@99
+				location   	(-502, -735)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8C30305"
+				client     	@99
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$107" @101
+				Parent_View 	@99
+				location   	(-502, -735)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8C30306"
+				client     	@99
+				supplier   	@92
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$111" @102
+			location   	(2088, 1688)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B93203A2"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$112" @103
+				Parent_View 	@102
+				location   	(-184, 88)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9330259"
+				client     	@102
+				supplier   	@49
+				line_style 	0)
+			    (object RoleView "$UNNAMED$113" @104
+				Parent_View 	@102
+				location   	(-184, 88)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B933025B"
+				client     	@102
+				supplier   	@92
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$114" @105
+			location   	(1326, 1590)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B93E03CE"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$115" @106
+				Parent_View 	@105
+				location   	(942, 6)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B94102CE"
+				client     	@105
+				supplier   	@92
+				line_style 	0)
+			    (object RoleView "$UNNAMED$116" @107
+				Parent_View 	@105
+				location   	(942, 6)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9410313"
+				client     	@105
+				supplier   	@69
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$117" @108
+			location   	(1326, 1590)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B94501DB"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$118" @109
+				Parent_View 	@108
+				location   	(-946, -10)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9470151"
+				client     	@108
+				supplier   	@69
+				line_style 	0)
+			    (object RoleView "$UNNAMED$119" @110
+				Parent_View 	@108
+				location   	(-946, -10)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9470182"
+				client     	@108
+				supplier   	@92
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::ﬁ”„ «œ«—… «·„ÊŸ›Ì‰" @111
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(368, 1184)
+			label      	(object ItemLabel
+			    Parent_View 	@111
+			    location   	(368, 1344)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"ﬁ”„ «œ«—… «·„ÊŸ›Ì‰")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B6D60052"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$120" @112
+			location   	(393, 1036)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B983038B"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$121" @113
+				Parent_View 	@112
+				location   	(25, -148)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B98B038E"
+				client     	@112
+				supplier   	@50
+				line_style 	0)
+			    (object RoleView "$UNNAMED$122" @114
+				Parent_View 	@112
+				location   	(25, -148)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B98B03C7"
+				client     	@112
+				supplier   	@111
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$123" @115
+			location   	(376, 1436)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B9910370"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$124" @116
+				Parent_View 	@115
+				location   	(8, 252)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9920383"
+				client     	@115
+				supplier   	@69
+				line_style 	0)
+			    (object RoleView "$UNNAMED$125" @117
+				Parent_View 	@115
+				location   	(8, 252)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B99203BD"
+				client     	@115
+				supplier   	@111
+				line_style 	0)))
+		    (object UsesView "" @118
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B9970198"
+			client     	@50
+			supplier   	@111
+			line_style 	0)
+		    (object AssociationViewNew "$UNNAMED$126" @119
+			location   	(373, 755)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B99B028B"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$127" @120
+				Parent_View 	@119
+				location   	(5, -429)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B99C0339"
+				client     	@119
+				supplier   	@82
+				line_style 	0)
+			    (object RoleView "$UNNAMED$128" @121
+				Parent_View 	@119
+				location   	(5, -429)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B99C0373"
+				client     	@119
+				supplier   	@111
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$129" @122
+			location   	(1318, 1389)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B9A901BE"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$130" @123
+				Parent_View 	@122
+				location   	(950, 205)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9B50381"
+				client     	@122
+				supplier   	@92
+				line_style 	0)
+			    (object RoleView "$UNNAMED$131" @124
+				Parent_View 	@122
+				location   	(950, 205)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9B503C3"
+				client     	@122
+				supplier   	@111
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::ﬁ”„ ‘Êƒ‰ «·ÿ·»…" @125
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(2224, 1232)
+			label      	(object ItemLabel
+			    Parent_View 	@125
+			    location   	(2224, 1392)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"ﬁ”„ ‘Êƒ‰ «·ÿ·»…")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B6B70152"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$60" @126
+			location   	(1747, 681)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7D60271"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$61" @127
+				Parent_View 	@126
+				location   	(-349, -455)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7D802AA"
+				client     	@126
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$62" @128
+				Parent_View 	@126
+				location   	(-349, -455)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7D802AB"
+				client     	@126
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$63" @129
+			location   	(1776, 995)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7DB00B2"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$64" @130
+				Parent_View 	@129
+				location   	(-320, -141)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7DE02CB"
+				client     	@129
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$65" @131
+				Parent_View 	@129
+				location   	(-320, -141)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7DE02CC"
+				client     	@129
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$66" @132
+			location   	(1776, 1093)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7E10061"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$67" @133
+				Parent_View 	@132
+				location   	(-320, -43)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7E30299"
+				client     	@132
+				supplier   	@33
+				line_style 	0)
+			    (object RoleView "$UNNAMED$68" @134
+				Parent_View 	@132
+				location   	(-320, -43)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7E3029A"
+				client     	@132
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$69" @135
+			location   	(1776, 1206)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B7E6027C"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$70" @136
+				Parent_View 	@135
+				location   	(-320, 70)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7EA01B2"
+				client     	@135
+				supplier   	@32
+				line_style 	0)
+			    (object RoleView "$UNNAMED$71" @137
+				Parent_View 	@135
+				location   	(-320, 70)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B7EA01B3"
+				client     	@135
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$90" @138
+			location   	(1839, 1494)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B86C0304"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$91" @139
+				Parent_View 	@138
+				location   	(-353, 326)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B86E0109"
+				client     	@138
+				supplier   	@34
+				line_style 	0)
+			    (object RoleView "$UNNAMED$92" @140
+				Parent_View 	@138
+				location   	(-353, 326)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B86E010A"
+				client     	@138
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$96" @141
+			location   	(1632, 1490)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B89A01D6"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$97" @142
+				Parent_View 	@141
+				location   	(-560, 322)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B89C036A"
+				client     	@141
+				supplier   	@35
+				line_style 	0)
+			    (object RoleView "$UNNAMED$98" @143
+				Parent_View 	@141
+				location   	(-560, 322)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B89C036B"
+				client     	@141
+				supplier   	@125
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$132" @144
+			location   	(1294, 1206)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B9BA0067"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$133" @145
+				Parent_View 	@144
+				location   	(926, 22)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9BB00AD"
+				client     	@144
+				supplier   	@125
+				line_style 	0)
+			    (object RoleView "$UNNAMED$134" @146
+				Parent_View 	@144
+				location   	(926, 22)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B9BB00DC"
+				client     	@144
+				supplier   	@111
+				line_style 	0)))
+		    (object ClassView "Class" "Use Case View::«·ÿ«·»" @147
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(2256, 176)
+			label      	(object ItemLabel
+			    Parent_View 	@147
+			    location   	(2256, 336)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	327
+			    justify    	0
+			    label      	"«·ÿ«·»")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B1140202"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$21" @148
+			location   	(1792, 158)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4890307"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$22" @149
+				Parent_View 	@148
+				location   	(-208, -274)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B48A030D"
+				client     	@148
+				supplier   	@38
+				line_style 	0)
+			    (object RoleView "$UNNAMED$23" @150
+				Parent_View 	@148
+				location   	(-208, -274)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B48A030E"
+				client     	@148
+				supplier   	@147
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$24" @151
+			location   	(1786, 441)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B48F0358"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$25" @152
+				Parent_View 	@151
+				location   	(-214, 9)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B491020E"
+				client     	@151
+				supplier   	@36
+				line_style 	0)
+			    (object RoleView "$UNNAMED$26" @153
+				Parent_View 	@151
+				location   	(-214, 9)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B491020F"
+				client     	@151
+				supplier   	@147
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$93" @154
+			location   	(1836, 993)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B873002F"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$94" @155
+				Parent_View 	@154
+				location   	(-308, 561)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8750131"
+				client     	@154
+				supplier   	@34
+				line_style 	0)
+			    (object RoleView "$UNNAMED$95" @156
+				Parent_View 	@154
+				location   	(-308, 561)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B8750132"
+				client     	@154
+				supplier   	@147
+				line_style 	0)))
+		    (object UseCaseView "Use Case View::«÷«›… „ﬁ——" @157
+			location   	(1280, 544)
+			label      	(object ItemLabel
+			    Parent_View 	@157
+			    location   	(1280, 682)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"«÷«›… „ﬁ——")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	13434879
+			quidu      	"5F01B38B0356"
+			height     	118
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$48" @158
+			location   	(837, 669)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B4D802C2"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$49" @159
+				Parent_View 	@158
+				location   	(597, -611)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D9033E"
+				client     	@158
+				supplier   	@157
+				line_style 	0)
+			    (object RoleView "$UNNAMED$50" @160
+				Parent_View 	@158
+				location   	(597, -611)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B4D9033F"
+				client     	@158
+				supplier   	@50
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$108" @161
+			location   	(1991, 656)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01B49B0298"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$109" @162
+				Parent_View 	@161
+				location   	(-9, -288)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B49C038D"
+				client     	@161
+				supplier   	@157
+				line_style 	0)
+			    (object RoleView "$UNNAMED$110" @163
+				Parent_View 	@161
+				location   	(-9, -288)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01B49C038E"
+				client     	@161
+				supplier   	@39
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$135" @164
+			location   	(1792, 347)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"5F01BA7900FD"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$136" @165
+				Parent_View 	@164
+				location   	(-464, 171)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01BA7B00CE"
+				client     	@164
+				supplier   	@157
+				line_style 	0)
+			    (object RoleView "$UNNAMED$137" @166
+				Parent_View 	@164
+				location   	(-464, 171)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"5F01BA7B00CF"
+				client     	@164
+				supplier   	@147
+				line_style 	0)))))))
+    root_category 	(object Class_Category "Logical View"
+	quid       	"5F00802801F3"
+	exportControl 	"Public"
+	global     	TRUE
+	subsystem  	"Component View"
+	quidu      	"5F00802801F5"
+	logical_models 	(list unit_reference_list
+	    (object Class "NewInterface"
+		quid       	"5F0080670049"
+		stereotype 	"Interface"
+		language   	"Java"))
+	logical_presentations 	(list unit_reference_list
+	    (object ClassDiagram "Main"
+		quid       	"5F008028037B"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    root_subsystem 	(object SubSystem "Component View"
+	quid       	"5F00802801F5"
+	physical_models 	(list unit_reference_list)
+	physical_presentations 	(list unit_reference_list
+	    (object Module_Diagram "Main"
+		quid       	"5F0080280379"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    process_structure 	(object Processes
+	quid       	"5F00802801F6"
+	ProcsNDevs 	(list
+	    (object Process_Diagram "Deployment View"
+		quid       	"5F00802801F8"
+		title      	"Deployment View"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    properties 	(object Properties
+	attributes 	(list Attribute_Set
+	    (object Attribute
+		tool       	"DDL"
+		name       	"propertyId"
+		value      	"809135966")
+	    (object Attribute
+		tool       	"DDL"
+		name       	"default__Project"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"DDL"
+			name       	"DataBase"
+			value      	("DataBaseSet" 800))
+		    (object Attribute
+			tool       	"DDL"
+			name       	"DataBaseSet"
+			value      	(list Attribute_Set
+			    (object Attribute
+				tool       	"DDL"
+				name       	"ANSI"
+				value      	800)
+			    (object Attribute
+				tool       	"DDL"
+				name       	"Oracle"
+				value      	801)
+			    (object Attribute
+				tool       	"DDL"
+				name       	"SQLServer"
+				value      	802)
+			    (object Attribute
+				tool       	"DDL"
+				name       	"Sybase"
+				value      	803)
+			    (object Attribute
+				tool       	"DDL"
+				name       	"Watcom"
+				value      	804)))
+		    (object Attribute
+			tool       	"DDL"
+			name       	"PrimaryKeyColumnName"
+			value      	"Id")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"PrimaryKeyColumnType"
+			value      	"NUMBER(5)")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"ViewName"
+			value      	"V_")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"TableName"
+			value      	"T_")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"InheritSuffix"
+			value      	"_V")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"DropClause"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"BaseViews"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"DDLScriptFilename"
+			value      	"DDL1.SQL")))
+	    (object Attribute
+		tool       	"DDL"
+		name       	"default__Attribute"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"DDL"
+			name       	"ColumnType"
+			value      	"VARCHAR")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"Length"
+			value      	"")
+		    (object Attribute
+			tool       	"DDL"
+			name       	"NullsOK"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"PrimaryKey"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"Unique"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"CompositeUnique"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"DDL"
+			name       	"CheckConstraint"
+			value      	"")))
+	    (object Attribute
+		tool       	"DDL"
+		name       	"HiddenTool"
+		value      	FALSE)
+	    (object Attribute
+		tool       	"IDL"
+		name       	"propertyId"
+		value      	"809135966")
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Project"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CreateMissingDirectories"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"StopOnError"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"Directory"
+			value      	"AUTO GENERATE")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GeneratePreserveRegions"
+			value      	TRUE)))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Class"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"ImplementationType"
+			value      	"")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"ConstValue"
+			value      	"")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateDefaultSpecifier"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"DefaultSpecifier"
+			value      	"")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IDLElement"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IDLSpecificationType"
+			value      	("IDLSpecSet" 22))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IDLSpecSet"
+			value      	(list Attribute_Set
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Interface"
+				value      	22)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Typedef"
+				value      	54)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Enumeration"
+				value      	8)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Const"
+				value      	71)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Exception"
+				value      	61)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Struct"
+				value      	51)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Union"
+				value      	81)))))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Module-Spec"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"Generate"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CmIdentification"
+			value      	(value Text "  %X% %Q% %Z% %W%"))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CopyrightNotice"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"FileName"
+			value      	"AUTO GENERATE")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateIDLModule"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"InclusionProtectionSymbol"
+			value      	"AUTO GENERATE")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"AdditionalIncludes"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IncludeBySimpleName"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Module-Body"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CmIdentification"
+			value      	(value Text "  %X% %Q% %Z% %W%"))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CopyrightNotice"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"FileName"
+			value      	"AUTO GENERATE")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"AdditionalIncludes"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IncludeBySimpleName"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Operation"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"OperationIsOneWay"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"Context"
+			value      	"")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"Raises"
+			value      	"")))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Attribute"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"CaseSpecifier"
+			value      	"")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateDataMember"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"DataMemberName"
+			value      	"$relationship")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IsReadOnly"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IsConst"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"ConstValue"
+			value      	"")))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Has"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"NameIfUnlabeled"
+			value      	"the_$supplier")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateDataMember"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"DataMemberName"
+			value      	"$relationship")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateForwardReference"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IsReadOnly"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"BoundedHasRelType"
+			value      	("HasRelTypeSet" 47))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"HasRelTypeSet"
+			value      	(list Attribute_Set
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Array"
+				value      	24)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Sequence"
+				value      	47)))))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Role"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"NameIfUnlabeled"
+			value      	"the_$supplier")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateDataMember"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"DataMemberName"
+			value      	"$relationship")
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateForwardReference"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"IsReadOnly"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"IDL"
+			name       	"BoundedRoleType"
+			value      	("AssocTypeSet" 47))
+		    (object Attribute
+			tool       	"IDL"
+			name       	"AssocTypeSet"
+			value      	(list Attribute_Set
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Array"
+				value      	24)
+			    (object Attribute
+				tool       	"IDL"
+				name       	"Sequence"
+				value      	47)))))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Uses"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"GenerateForwardReference"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"default__Subsystem"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"IDL"
+			name       	"Directory"
+			value      	"AUTO GENERATE")))
+	    (object Attribute
+		tool       	"IDL"
+		name       	"HiddenTool"
+		value      	FALSE)
+	    (object Attribute
+		tool       	"Java"
+		name       	"propertyId"
+		value      	"809135966")
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Project"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"CreateMissingDirectories"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"StopOnError"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Directory"
+			value      	"AUTO GENERATE")
+		    (object Attribute
+			tool       	"Java"
+			name       	"UsePrefixes"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"InstanceVariablePrefix"
+			value      	"m_")
+		    (object Attribute
+			tool       	"Java"
+			name       	"ClassVariablePrefix"
+			value      	"s_")
+		    (object Attribute
+			tool       	"Java"
+			name       	"DefaultAttributeDataType"
+			value      	"int")
+		    (object Attribute
+			tool       	"Java"
+			name       	"DefaultOperationReturnType"
+			value      	"void")))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Class"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"Final"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateDefaultConstructor"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"ConstructorIs"
+			value      	("Ctor_Set" 62))
+		    (object Attribute
+			tool       	"Java"
+			name       	"Ctor_Set"
+			value      	(list Attribute_Set
+			    (object Attribute
+				tool       	"Java"
+				name       	"Public"
+				value      	62)
+			    (object Attribute
+				tool       	"Java"
+				name       	"Protected"
+				value      	63)
+			    (object Attribute
+				tool       	"Java"
+				name       	"Private"
+				value      	64)))
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateFinalizer"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateStaticInitializer"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateInstanceInitializer"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Module-Spec"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"Generate"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"CmIdentification"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"Java"
+			name       	"CopyrightNotice"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"Java"
+			name       	"AdditionalImports"
+			value      	(value Text ""))))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Module-Body"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"Generate"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"CmIdentification"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"Java"
+			name       	"CopyrightNotice"
+			value      	(value Text ""))
+		    (object Attribute
+			tool       	"Java"
+			name       	"AdditionalImports"
+			value      	(value Text ""))))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Operation"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"Abstract"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Static"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Final"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Native"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Synchronized"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Attribute"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateDataMember"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Final"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Transient"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Volatile"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"Java"
+		name       	"default__Role"
+		value      	(list Attribute_Set
+		    (object Attribute
+			tool       	"Java"
+			name       	"GenerateDataMember"
+			value      	TRUE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"ContainerClass"
+			value      	"")
+		    (object Attribute
+			tool       	"Java"
+			name       	"InitialValue"
+			value      	"")
+		    (object Attribute
+			tool       	"Java"
+			name       	"Final"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Transient"
+			value      	FALSE)
+		    (object Attribute
+			tool       	"Java"
+			name       	"Volatile"
+			value      	FALSE)))
+	    (object Attribute
+		tool       	"Java"
+		name       	"HiddenTool"
+		value      	FALSE)
+	    (object Attribute
+		tool       	"SCC"
+		name       	"HiddenTool"
+		value      	FALSE))
+	quid       	"5F00802801F7"))

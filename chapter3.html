@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفصل الثالث - مرحلة التصميم</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'arabic': ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1e3a8a',
+                        'secondary': '#3b82f6',
+                        'accent': '#60a5fa',
+                        'dark': '#1e293b',
+                        'light': '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .chapter-header {
+            background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+        }
+        .design-card {
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .design-card:hover {
+            border-color: #60a5fa;
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.15);
+        }
+        .interface-mockup {
+            background: linear-gradient(135deg, rgba(96, 165, 250, 0.1), rgba(147, 197, 253, 0.1));
+            border: 2px dashed #60a5fa;
+        }
+        .database-table {
+            transition: all 0.3s ease;
+        }
+        .database-table:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="font-arabic bg-gradient-to-br from-slate-50 to-blue-50">
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-sm shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-2xl font-bold gradient-text">
+                        <i class="fas fa-university mr-2"></i>
+                        SUMS
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الرئيسية</a>
+                    <a href="chapter1.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الأول</a>
+                    <a href="chapter2.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الثاني</a>
+                    <a href="chapter3.html" class="text-accent font-semibold">الفصل الثالث</a>
+                    <a href="chapter4.html" class="text-gray-700 hover:text-primary transition-colors duration-300">الفصل الرابع</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chapter Header -->
+    <div class="chapter-header text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <div class="w-24 h-24 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-pencil-ruler text-4xl text-white"></i>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">الفصل الثالث</h1>
+                <h2 class="text-2xl md:text-3xl font-semibold opacity-90">مرحلة التصميم</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Interface Components -->
+        <div class="design-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-desktop text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">مكونات واجهة المخاطبة</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="text-xl font-semibold text-blue-600 mb-4">
+                            <i class="fas fa-palette mr-2"></i>
+                            مبادئ التصميم
+                        </h4>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 ml-3 mt-1"></i>
+                                <span><strong>البساطة:</strong> واجهة نظيفة وسهلة الفهم</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 ml-3 mt-1"></i>
+                                <span><strong>الاستجابة:</strong> يعمل على جميع الأجهزة</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 ml-3 mt-1"></i>
+                                <span><strong>الوضوح:</strong> تسميات واضحة وأيقونات مفهومة</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 ml-3 mt-1"></i>
+                                <span><strong>السرعة:</strong> تحميل سريع وتفاعل فوري</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-100">
+                        <h4 class="text-xl font-semibold text-green-600 mb-4">
+                            <i class="fas fa-users mr-2"></i>
+                            فئات المستخدمين
+                        </h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center p-3 bg-white rounded-lg">
+                                <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 ml-3">
+                                    <i class="fas fa-user-graduate text-lg"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-800">الطلاب</div>
+                                    <div class="text-sm text-gray-600">واجهة سهلة للتسجيل والمتابعة</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg">
+                                <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 ml-3">
+                                    <i class="fas fa-chalkboard-teacher text-lg"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-800">أعضاء هيئة التدريس</div>
+                                    <div class="text-sm text-gray-600">أدوات متقدمة لإدارة المقررات</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg">
+                                <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 ml-3">
+                                    <i class="fas fa-user-tie text-lg"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-800">الإداريين</div>
+                                    <div class="text-sm text-gray-600">لوحة تحكم شاملة للإدارة</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="interface-mockup p-8 rounded-xl">
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center justify-between mb-6">
+                                <h5 class="text-xl font-bold text-gray-800">بوابة الطالب</h5>
+                                <div class="flex space-x-2">
+                                    <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                                    <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                                    <i class="fas fa-user-circle text-blue-600 text-2xl ml-4"></i>
+                                    <div>
+                                        <div class="font-semibold text-gray-800">أحمد محمد</div>
+                                        <div class="text-sm text-gray-600">طالب - كلية الهندسة</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="bg-green-50 p-4 rounded-lg text-center">
+                                        <i class="fas fa-book text-green-600 text-xl mb-2"></i>
+                                        <div class="text-sm text-gray-600">المقررات</div>
+                                        <div class="font-bold text-green-600">6</div>
+                                    </div>
+                                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                                        <i class="fas fa-chart-line text-purple-600 text-xl mb-2"></i>
+                                        <div class="text-sm text-gray-600">المعدل</div>
+                                        <div class="font-bold text-purple-600">3.75</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-2">
+                                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                        <i class="fas fa-calendar ml-2"></i>
+                                        الجدول الدراسي
+                                    </button>
+                                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                        <i class="fas fa-graduation-cap ml-2"></i>
+                                        النتائج
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input/Output Design -->
+        <div class="design-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-exchange-alt text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">تصميم المدخلات والمخرجات ومواصفاتها</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Input Design -->
+                <div class="space-y-6">
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-100">
+                        <h4 class="text-xl font-semibold text-green-600 mb-4">
+                            <i class="fas fa-keyboard mr-2"></i>
+                            تصميم المدخلات
+                        </h4>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-2">نموذج تسجيل الطالب</h5>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div>
+                                        <label class="block text-sm text-gray-600 mb-1">الاسم الكامل</label>
+                                        <input type="text" class="w-full p-2 border rounded text-sm" placeholder="أحمد محمد عبد الله">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm text-gray-600 mb-1">رقم الهوية</label>
+                                        <input type="text" class="w-full p-2 border rounded text-sm" placeholder="1234567890">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm text-gray-600 mb-1">البريد الإلكتروني</label>
+                                        <input type="email" class="w-full p-2 border rounded text-sm" placeholder="student@university.edu">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm text-gray-600 mb-1">رقم الجوال</label>
+                                        <input type="tel" class="w-full p-2 border rounded text-sm" placeholder="05XXXXXXXX">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-2">معايير التحقق</h5>
+                                <ul class="space-y-1 text-sm text-gray-700">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        عدم السماح بالحقول الفارغة
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        التحقق من صحة البريد الإلكتروني
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        التحقق من طول رقم الهوية
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        التحقق من تنسيق رقم الجوال
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Output Design -->
+                <div class="space-y-6">
+                    <div class="bg-orange-50 p-6 rounded-xl border border-orange-100">
+                        <h4 class="text-xl font-semibold text-orange-600 mb-4">
+                            <i class="fas fa-file-alt mr-2"></i>
+                            تصميم المخرجات
+                        </h4>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-3">تقرير الأداء الأكاديمي</h5>
+                                <div class="space-y-3">
+                                    <div class="flex justify-between items-center p-3 bg-blue-50 rounded">
+                                        <span class="text-gray-700">المعدل التراكمي</span>
+                                        <span class="font-bold text-blue-600">3.75</span>
+                                    </div>
+                                    <div class="flex justify-between items-center p-3 bg-green-50 rounded">
+                                        <span class="text-gray-700">الوحدات المكتملة</span>
+                                        <span class="font-bold text-green-600">120</span>
+                                    </div>
+                                    <div class="flex justify-between items-center p-3 bg-purple-50 rounded">
+                                        <span class="text-gray-700">الترتيب</span>
+                                        <span class="font-bold text-purple-600">15 من 200</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-2">أنواع التقارير</h5>
+                                <div class="grid grid-cols-2 gap-2 text-sm">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-pdf text-red-500 ml-2"></i>
+                                        <span>PDF</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-excel text-green-500 ml-2"></i>
+                                        <span>Excel</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-word text-blue-500 ml-2"></i>
+                                        <span>Word</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-print text-gray-500 ml-2"></i>
+                                        <span>طباعة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Specifications -->
+            <div class="mt-8 bg-gray-50 p-6 rounded-xl border border-gray-200">
+                <h4 class="text-xl font-semibold text-gray-600 mb-4">
+                    <i class="fas fa-cogs mr-2"></i>
+                    مواصفات النظام
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-tachometer-alt text-blue-600 text-2xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-1">الأداء</h5>
+                        <p class="text-sm text-gray-600">زمن استجابة &lt; 3 ثواني</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-users text-green-600 text-2xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-1">المستخدمين</h5>
+                        <p class="text-sm text-gray-600">دعم 10,000 مستخدم متزامن</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-database text-purple-600 text-2xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-1">البيانات</h5>
+                        <p class="text-sm text-gray-600">سعة تخزين 100GB</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-shield-alt text-orange-600 text-2xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-1">الأمان</h5>
+                        <p class="text-sm text-gray-600">تشفير AES-256</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Database Design -->
+        <div class="design-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-database text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">قواعد البيانات</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                    <div class="bg-purple-50 p-6 rounded-xl border border-purple-100">
+                        <h4 class="text-xl font-semibold text-purple-600 mb-4">
+                            <i class="fas fa-sitemap mr-2"></i>
+                            نموذج البيانات
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-3">الكيانات الرئيسية</h5>
+                                <div class="space-y-2">
+                                    <div class="database-table bg-blue-50 p-3 rounded-lg border">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-semibold text-blue-600">الطلاب (Students)</span>
+                                            <span class="text-sm text-gray-600">جدول رئيسي</span>
+                                        </div>
+                                        <div class="mt-2 text-sm text-gray-700">
+                                            StudentID, Name, Email, Phone, MajorID, GPA
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="database-table bg-green-50 p-3 rounded-lg border">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-semibold text-green-600">المقررات (Courses)</span>
+                                            <span class="text-sm text-gray-600">جدول رئيسي</span>
+                                        </div>
+                                        <div class="mt-2 text-sm text-gray-700">
+                                            CourseID, CourseName, Credits, DepartmentID, Prerequisites
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="database-table bg-orange-50 p-3 rounded-lg border">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-semibold text-orange-600">النتائج (Results)</span>
+                                            <span class="text-sm text-gray-600">جدول ربط</span>
+                                        </div>
+                                        <div class="mt-2 text-sm text-gray-700">
+                                            ResultID, StudentID, CourseID, Grade, Semester
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-50 p-6 rounded-xl border border-indigo-100">
+                        <h4 class="text-xl font-semibold text-indigo-600 mb-4">
+                            <i class="fas fa-key mr-2"></i>
+                            العلاقات بين الجداول
+                        </h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center p-3 bg-white rounded-lg border">
+                                <i class="fas fa-link text-indigo-500 ml-3"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">طلاب ← → نتائج</div>
+                                    <div class="text-sm text-gray-600">علاقة واحد إلى كثير</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg border">
+                                <i class="fas fa-link text-indigo-500 ml-3"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">مقررات ← → نتائج</div>
+                                    <div class="text-sm text-gray-600">علاقة واحد إلى كثير</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg border">
+                                <i class="fas fa-link text-indigo-500 ml-3"></i>
+                                <div>
+                                    <div class="font-semibold text-gray-800">أساتذة ← → مقررات</div>
+                                    <div class="text-sm text-gray-600">علاقة كثير إلى كثير</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-red-50 p-6 rounded-xl border border-red-100">
+                        <h4 class="text-xl font-semibold text-red-600 mb-4">
+                            <i class="fas fa-shield-alt mr-2"></i>
+                            معايير الأمان
+                        </h4>
+                        <div class="space-y-3">
+                            <div class="bg-white p-3 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-2">التحكم في الوصول</h5>
+                                <ul class="space-y-1 text-sm text-gray-700">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-user-lock text-red-500 ml-2"></i>
+                                        مستويات مختلفة للوصول حسب الصلاحية
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-key text-red-500 ml-2"></i>
+                                        كلمة مرور مشفرة بـ SHA-256
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-clock text-red-500 ml-2"></i>
+                                        جلسات عمل بزمن محدد
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-white p-3 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-2">النسخ الاحتياطي</h5>
+                                <ul class="space-y-1 text-sm text-gray-700">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-database text-red-500 ml-2"></i>
+                                        نسخ احتياطي يومي تلقائي
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-cloud text-red-500 ml-2"></i>
+                                        تخزين على السحابة
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-history text-red-500 ml-2"></i>
+                                        الإبقاء على 30 نسخة سابقة
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-100">
+                        <h4 class="text-xl font-semibold text-yellow-600 mb-4">
+                            <i class="fas fa-cogs mr-2"></i>
+                            معايير الأداء
+                        </h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-yellow-600 mb-1">&lt; 1s</div>
+                                <div class="text-sm text-gray-600">زمن الاستعلام</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-yellow-600 mb-1">99.9%</div>
+                                <div class="text-sm text-gray-600">التوافر</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-yellow-600 mb-1">10K</div>
+                                <div class="text-sm text-gray-600">الاتصالات المتزامنة</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-yellow-600 mb-1">100GB</div>
+                                <div class="text-sm text-gray-600">سعة التخزين</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Testing and Development -->
+        <div class="design-card bg-white p-8 rounded-2xl shadow-lg mb-8">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-white ml-4">
+                    <i class="fas fa-vial text-xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-gray-800">اختبار النظام وتطويره</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                    <div class="bg-red-50 p-6 rounded-xl border border-red-100">
+                        <h4 class="text-xl font-semibold text-red-600 mb-4">
+                            <i class="fas fa-list-check mr-2"></i>
+                            استراتيجية الاختبار
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-3">أنواع الاختبارات</h5>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        اختبار الوحدات (Unit Testing)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        اختبار التكامل (Integration Testing)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        اختبار النظام (System Testing)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-check text-green-500 ml-2"></i>
+                                        اختبار القبول (Acceptance Testing)
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-3">أدوات الاختبار</h5>
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-tools text-red-500 ml-2"></i>
+                                        <span>Jest للواجهة الأمامية</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-tools text-red-500 ml-2"></i>
+                                        <span>Postman للواجهة البرمجية</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-tools text-red-500 ml-2"></i>
+                                        <span>Selenium للاختبار التلقائي</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-tools text-red-500 ml-2"></i>
+                                        <span>JMeter لاختبار الأداء</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="text-xl font-semibold text-blue-600 mb-4">
+                            <i class="fas fa-code-branch mr-2"></i>
+                            خطة التطوير
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-semibold text-gray-800 mb-3">المراحل التطويرية</h5>
+                                <div class="space-y-3">
+                                    <div class="flex items-center p-3 bg-blue-50 rounded-lg">
+                                        <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-sm font-bold ml-3">1</div>
+                                        <div>
+                                            <div class="font-semibold text-gray-800">المرحلة الأولى: الواجهة الأمامية</div>
+                                            <div class="text-sm text-gray-600">React.js - 4 أسابيع</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center p-3 bg-green-50 rounded-lg">
+                                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600 text-sm font-bold ml-3">2</div>
+                                        <div>
+                                            <div class="font-semibold text-gray-800">المرحلة الثانية: الواجهة الخلفية</div>
+                                            <div class="text-sm text-gray-600">Node.js - 3 أسابيع</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center p-3 bg-orange-50 rounded-lg">
+                                        <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 text-sm font-bold ml-3">3</div>
+                                        <div>
+                                            <div class="font-semibold text-gray-800">المرحلة الثالثة: قاعدة البيانات</div>
+                                            <div class="text-sm text-gray-600">MySQL - 2 أسبوع</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center p-3 bg-purple-50 rounded-lg">
+                                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 text-sm font-bold ml-3">4</div>
+                                        <div>
+                                            <div class="font-semibold text-gray-800">المرحلة الرابعة: الاختبار</div>
+                                            <div class="text-sm text-gray-600">اختبار شامل - 2 أسبوع</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-100">
+                        <h4 class="text-xl font-semibold text-green-600 mb-4">
+                            <i class="fas fa-clipboard-check mr-2"></i>
+                            معايير الجودة
+                        </h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-green-600 mb-1">95%</div>
+                                <div class="text-sm text-gray-600">نسبة اجتياز الاختبارات</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-green-600 mb-1">&lt; 0.1%</div>
+                                <div class="text-sm text-gray-600">نسبة الأخطاء المسموح بها</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-green-600 mb-1">100%</div>
+                                <div class="text-sm text-gray-600">تغطية الكود</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-green-600 mb-1">A+</div>
+                                <div class="text-sm text-gray-600">تقييم الكود</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testing Timeline -->
+            <div class="mt-8 bg-gray-50 p-6 rounded-xl border border-gray-200">
+                <h4 class="text-xl font-semibold text-gray-600 mb-4">
+                    <i class="fas fa-calendar-alt mr-2"></i>
+                    الجدول الزمني للاختبار
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-white rounded-lg border">
+                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-vial text-red-600 text-xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-2">اختبار الوحدات</h5>
+                        <p class="text-sm text-gray-600">أسبوع 1-2</p>
+                    </div>
+                    <div class="text-center p-4 bg-white rounded-lg border">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-puzzle-piece text-blue-600 text-xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-2">اختبار التكامل</h5>
+                        <p class="text-sm text-gray-600">أسبوع 3-4</p>
+                    </div>
+                    <div class="text-center p-4 bg-white rounded-lg border">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-cogs text-green-600 text-xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-2">اختبار النظام</h5>
+                        <p class="text-sm text-gray-600">أسبوع 5-6</p>
+                    </div>
+                    <div class="text-center p-4 bg-white rounded-lg border">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-users text-purple-600 text-xl"></i>
+                        </div>
+                        <h5 class="font-semibold text-gray-800 mb-2">اختبار القبول</h5>
+                        <p class="text-sm text-gray-600">أسبوع 7-8</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="flex justify-between items-center mt-12">
+            <a href="chapter2.html" class="flex items-center text-gray-600 hover:text-primary transition-colors">
+                <i class="fas fa-arrow-right ml-2"></i>
+                الفصل السابق: البيانات والمتطلبات
+            </a>
+            <a href="chapter4.html" class="flex items-center bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full hover:shadow-lg transition-all">
+                الفصل التالي: النتائج والمراجع
+                <i class="fas fa-arrow-left mr-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">© 2024 مشروع هندسة البرمجيات - الفصل الثالث: مرحلة التصميم</p>
+        </div>
+    </footer>
+
+    <script>
+        // Interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate design cards
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.design-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+
+            // Database table hover effects
+            document.querySelectorAll('.database-table').forEach(table => {
+                table.addEventListener('mouseenter', function() {
+                    this.style.backgroundColor = '#dbeafe';
+                });
+                
+                table.addEventListener('mouseleave', function() {
+                    const originalColor = this.classList.contains('bg-blue-50') ? '#eff6ff' : 
+                                        this.classList.contains('bg-green-50') ? '#f0fdf4' : 
+                                        this.classList.contains('bg-orange-50') ? '#fff7ed' : '#f8fafc';
+                    this.style.backgroundColor = originalColor;
+                });
+            });
+
+            // Interface mockup interactions
+            const buttons = document.querySelectorAll('.interface-mockup button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                });
+            });
+        });
+    </script>
+<script>
+    document.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === ' ') {
+            e.preventDefault();
+            window.parent.postMessage('go-next', '*');
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            window.parent.postMessage('go-prev', '*');
+        }
+    });
+</script>
+</body>
+</html>
